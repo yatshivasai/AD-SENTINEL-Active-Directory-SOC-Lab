@@ -73,3 +73,16 @@ Never commit passwords, authentication tokens, private keys, API keys, real user
 
 ## Author
 **Shiva Sai** — B.Tech ECE | Cybersecurity / SOC Analyst learning portfolio. Add preferred professional contact links before publishing.
+
+---
+
+## ☕ Support This Project
+
+If you find AD SENTINEL useful, consider supporting my work.
+Your support helps me develop more open-source cybersecurity tools and projects.
+
+<p align="center">
+  <a href="https://buymeacoffee.com/mokagan">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-Support_My_Work-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee">
+  </a>
+</p>
