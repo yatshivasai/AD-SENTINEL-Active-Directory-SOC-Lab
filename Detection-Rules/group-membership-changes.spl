@@ -1,0 +1,8 @@
+index=main sourcetype="XmlWinEventLog:Security"
+| rex field=_raw "<EventID[^>]*>(?<event_id>\d+)</EventID>"
+| search event_id="4728"
+| rex field=_raw "<Data Name='SubjectUserName'>(?<initiating_user>[^<]+)"
+| rex field=_raw "<Data Name='TargetUserName'>(?<target_group>[^<]+)"
+| rex field=_raw "<Data Name='MemberName'>(?<member_name>[^<]+)"
+| table _time host initiating_user target_group member_name _raw
+| sort -_time

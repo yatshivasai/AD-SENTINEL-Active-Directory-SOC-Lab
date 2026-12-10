@@ -1,0 +1,5 @@
+index=main sourcetype="XmlWinEventLog:Security"
+| rex field=_raw "<EventID[^>]*>(?<event_id>\d+)</EventID>"
+| search event_id IN ("4625","4720","4728")
+| eval mitre_candidate=case(event_id="4625","T1110 - Brute Force (candidate)",event_id="4720","T1136.002 - Domain Account",event_id="4728","T1098 - Account Manipulation (candidate)")
+| stats count values(host) AS hosts by event_id mitre_candidate

@@ -1,0 +1,5 @@
+index=main sourcetype="XmlWinEventLog:Security"
+| rex field=_raw "<EventID[^>]*>(?<event_id>\d+)</EventID>"
+| search event_id="4624"
+| table _time host sourcetype _raw
+| sort -_time
